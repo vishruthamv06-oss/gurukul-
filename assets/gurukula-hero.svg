@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" role="img" aria-label="Ancient Gurukula with Guru teaching students beneath a sacred banyan tree in a serene green ashram">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FCF7EA"/>
+      <stop offset="55%" stop-color="#E7F0DC"/>
+      <stop offset="100%" stop-color="#CFE1BE"/>
+    </linearGradient>
+    <linearGradient id="grass" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#87AE6B"/>
+      <stop offset="100%" stop-color="#4A6B36"/>
+    </linearGradient>
+    <linearGradient id="leafDark" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#537A3B"/>
+      <stop offset="100%" stop-color="#2E4A20"/>
+    </linearGradient>
+    <linearGradient id="leafLight" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#88B05E"/>
+      <stop offset="100%" stop-color="#4E7333"/>
+    </linearGradient>
+  </defs>
+  <rect width="900" height="560" fill="url(#sky)"/>
+  <circle cx="710" cy="145" r="52" fill="#F8D97A" opacity="0.9"/>
+  <circle cx="710" cy="145" r="88" fill="#F8D97A" opacity="0.25"/>
+  <!-- Gentle Hills -->
+  <path d="M0 320 Q180 260 390 305 T800 285 L900 295 L900 390 L0 390 Z" fill="#9BB883" opacity="0.55"/>
+  <!-- Ashram Cottage -->
+  <g transform="translate(635 268)">
+    <rect x="20" y="38" width="84" height="46" fill="#F6EBD4" stroke="#6B4423" stroke-width="2"/>
+    <rect x="52" y="54" width="20" height="30" rx="10" fill="#5C3A21"/>
+    <path d="M6 40 L62 6 L118 40 Z" fill="#A56A2E" stroke="#5C3A21" stroke-width="2"/>
+  </g>
+  <!-- Ashram Lawn -->
+  <path d="M0 350 Q320 330 620 352 T900 340 L900 560 L0 560 Z" fill="url(#grass)"/>
+  <!-- Banyan Platform & Trunk -->
+  <ellipse cx="265" cy="410" rx="115" ry="22" fill="#6B4423" stroke="#D4A64A" stroke-width="2"/>
+  <ellipse cx="265" cy="404" rx="102" ry="17" fill="#8C5D34"/>
+  <path d="M235 402 Q240 300 228 205 L130 165 L145 148 L244 180 L270 118 L292 122 L292 184 L420 154 L434 172 L298 208 Q290 305 300 402 Z" fill="#5C3A21"/>
+  <!-- Prop Roots -->
+  <path d="M148 205 Q144 300 148 395" stroke="#5C3A21" stroke-width="7" fill="none"/>
+  <path d="M390 198 Q396 295 390 392" stroke="#5C3A21" stroke-width="7" fill="none"/>
+  <!-- Lush Green Canopy -->
+  <ellipse cx="280" cy="135" rx="220" ry="82" fill="url(#leafDark)"/>
+  <ellipse cx="165" cy="162" rx="115" ry="56" fill="url(#leafDark)"/>
+  <ellipse cx="395" cy="158" rx="122" ry="56" fill="url(#leafDark)"/>
+  <ellipse cx="255" cy="108" rx="155" ry="60" fill="url(#leafLight)"/>
+  <ellipse cx="365" cy="124" rx="108" ry="48" fill="url(#leafLight)" opacity="0.9"/>
+  <!-- Guru Seated -->
+  <g transform="translate(265 362)">
+    <ellipse cx="0" cy="76" rx="64" ry="13" fill="#D4A64A"/>
+    <path d="M-48 68 Q-30 46 0 50 Q30 46 48 68 Q26 78 0 76 Q-26 78 -48 68 Z" fill="#D97A2B"/>
+    <path d="M-24 52 L-18 4 Q0 -6 18 4 L24 52 Z" fill="#C98E62"/>
+    <path d="M-18 6 Q4 32 24 50 L12 54 Q-8 30 -22 14 Z" fill="#D97A2B"/>
+    <circle cx="0" cy="-14" r="15" fill="#C98E62"/>
+    <path d="M-10 -6 Q0 10 10 -6 Q6 5 0 7 Q-6 5 -10 -6 Z" fill="#F4EDE0"/>
+    <circle cx="0" cy="-34" r="7" fill="#E6DCC8"/>
+  </g>
+  <!-- Students Listening -->
+  <g transform="translate(445 418)">
+    <ellipse cx="0" cy="52" rx="42" ry="9" fill="#D4A64A"/>
+    <path d="M-34 46 Q-20 30 0 34 Q20 30 34 46 Z" fill="#FAF4E4"/>
+    <path d="M-15 34 L-12 2 Q0 -4 12 2 L15 34 Z" fill="#BD8054"/>
+    <circle cx="0" cy="-12" r="12" fill="#BD8054"/>
+    <path d="M-11 -14 Q0 -26 11 -14 Z" fill="#2E1B10"/>
+  </g>
+  <g transform="translate(555 412)">
+    <ellipse cx="0" cy="52" rx="40" ry="9" fill="#D4A64A"/>
+    <path d="M-34 46 Q-20 30 0 34 Q20 30 34 46 Z" fill="#D97A2B"/>
+    <path d="M-15 34 L-12 2 Q0 -4 12 2 L15 34 Z" fill="#C98E62"/>
+    <circle cx="0" cy="-12" r="12" fill="#C98E62"/>
+    <path d="M-11 -14 Q0 -26 11 -14 Z" fill="#2E1B10"/>
+  </g>
+  <g transform="translate(665 426)">
+    <ellipse cx="0" cy="52" rx="40" ry="9" fill="#D4A64A"/>
+    <path d="M-34 46 Q-20 30 0 34 Q20 30 34 46 Z" fill="#FAF4E4"/>
+    <path d="M-15 34 L-12 2 Q0 -4 12 2 L15 34 Z" fill="#BD8054"/>
+    <circle cx="0" cy="-12" r="12" fill="#BD8054"/>
+    <path d="M-11 -14 Q0 -26 11 -14 Z" fill="#2E1B10"/>
+  </g>
+</svg>

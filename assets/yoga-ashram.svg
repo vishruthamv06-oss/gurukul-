@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 360" role="img" aria-label="Peaceful meditation silhouette beneath a lotus sunrise in an ashram garden">
+  <rect width="600" height="360" fill="#EAF2E1"/>
+  <circle cx="300" cy="165" r="105" fill="#F9E3A0" opacity="0.75"/>
+  <path d="M0 270 Q300 245 600 270 L600 360 L0 360 Z" fill="#6E9954"/>
+  <g transform="translate(300 225)">
+    <path d="M-56 44 Q-32 18 0 24 Q32 18 56 44 Z" fill="#5C3A21"/>
+    <path d="M-20 26 L-14 -14 Q0 -22 14 -14 L20 26 Z" fill="#6B4423"/>
+    <circle cx="0" cy="-34" r="14" fill="#6B4423"/>
+    <circle cx="0" cy="-34" r="28" fill="none" stroke="#C99738" stroke-width="2" stroke-dasharray="4 4"/>
+  </g>
+</svg>

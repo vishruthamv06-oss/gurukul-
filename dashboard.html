@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Student Dashboard &amp; Badges – GURUKULA</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div id="navbarMount"></div>
+
+  <section class="page-banner">
+    <div class="container">
+      <h1>Student Dashboard &amp; Achievement Badges</h1>
+      <p>Track your enrolled Gurukula courses, quiz scores, daily activities, Guru feedback, and earned digital badges.</p>
+    </div>
+  </section>
+
+  <main class="section">
+    <div class="container">
+      <!-- Guest Prompt -->
+      <div id="guestNotice" class="card" style="text-align:center; max-width:650px; margin:0 auto;" hidden>
+        <h3>Sign in to View Your Personal Dashboard</h3>
+        <p>Log in with your Shishya account or use our 1-click demo student account to track progress and badges.</p>
+        <div class="btn-group" style="justify-content:center;">
+          <button type="button" id="dashDemoBtn" class="btn btn-primary">Sign In as Demo Student</button>
+          <a href="auth.html" class="btn btn-outline">Go to Login / Register</a>
+        </div>
+      </div>
+
+      <!-- Logged-in Dashboard -->
+      <div id="dashboardContent" hidden>
+        <div class="grid-4" style="margin-bottom:2rem;">
+          <div class="card card-green">
+            <span class="tag">Shishya</span>
+            <h3 id="dashStudentName">—</h3>
+            <p id="dashStudentGrade" style="margin:0; color:var(--brown-muted);"></p>
+          </div>
+          <div class="card">
+            <span class="tag tag-gold">Learning Progress</span>
+            <h3 id="dashProgressText">0%</h3>
+            <div class="progress-track"><div class="progress-fill" id="dashProgressBar"></div></div>
+          </div>
+          <div class="card card-green">
+            <span class="tag">Total Points</span>
+            <h3 id="dashPoints">0 pts</h3>
+            <p style="margin:0; font-size:0.86rem; color:var(--brown-muted);">Earned from modules, quizzes, routine &amp; yoga</p>
+          </div>
+          <div class="card">
+            <span class="tag tag-gold">Completed Activities</span>
+            <h3 id="dashActivitiesCount">0</h3>
+            <p id="dashYogaText" style="margin:0; font-size:0.86rem; color:var(--brown-muted);"></p>
+          </div>
+        </div>
+
+        <!-- Achievement Badges -->
+        <section style="margin-bottom:2.5rem;">
+          <h2 class="section-title" style="text-align:left;">Digital Achievement Badges</h2>
+          <div class="grid-4" id="badgesGrid"></div>
+        </section>
+
+        <!-- Enrolled Courses & Quiz Scores -->
+        <div class="grid-2" style="margin-bottom:2.2rem;">
+          <div class="card card-green">
+            <h3>Enrolled Traditional Courses</h3>
+            <ul id="enrolledCoursesList" style="padding-left:1.2rem; display:grid; gap:0.5rem;"></ul>
+            <a href="learning.html" class="btn btn-primary btn-sm" style="margin-top:0.8rem;">Continue Studying →</a>
+          </div>
+
+          <div class="card">
+            <h3>Quiz Scores</h3>
+            <div id="quizScoresList"></div>
+            <a href="learning.html" class="btn btn-gold btn-sm" style="margin-top:0.8rem;">Take Another Quiz</a>
+          </div>
+        </div>
+
+        <!-- Guru Feedback -->
+        <div class="card card-green">
+          <span class="tag">Mentor Guidance</span>
+          <h3>Feedback from Your Guru</h3>
+          <div id="guruFeedbackList" style="display:grid; gap:0.75rem;"></div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <div id="footerMount"></div>
+  <script src="js/storage.js"></script>
+  <script src="js/common.js"></script>
+  <script src="js/dashboard.js"></script>
+</body>
+</html>

@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Daily Routine &amp; Practical Life Skills – GURUKULA</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Noto+Serif+Devanagari:wght@500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div id="navbarMount"></div>
+
+  <section class="page-banner">
+    <div class="container">
+      <h1>Daily Gurukula Routine &amp; Practical Life Skills</h1>
+      <p>Track your daily habits from Wake Up to Self-Study, earn points toward your Discipline Star badge, and cultivate real-world life skills.</p>
+    </div>
+  </section>
+
+  <main class="section">
+    <div class="container">
+      <!-- Routine Tracker -->
+      <div class="card card-green" style="margin-bottom:2.5rem;">
+        <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:1rem; margin-bottom:1rem;">
+          <div>
+            <span class="tag">Today's Dinacharya</span>
+            <h2 style="font-family:var(--font-display); margin:0;">Interactive Daily Routine Tracker</h2>
+          </div>
+          <div style="text-align:right;">
+            <strong id="routineSummary" style="font-size:1.05rem; color:var(--green-deep);">0 / 8 Completed</strong>
+            <div class="progress-track" style="width:220px; margin-top:0.35rem;">
+              <div class="progress-fill" id="routineProgressBar"></div>
+            </div>
+          </div>
+        </div>
+        <div id="routineLoginHint"></div>
+        <div id="routineList"></div>
+      </div>
+
+      <!-- Practical Life Skills -->
+      <section>
+        <h2 class="section-title" style="text-align:left;">Practical Life Skills (जीवन-कौशल्यम्)</h2>
+        <p style="color:var(--brown-muted); margin-bottom:1.5rem;">Gurukula students learned self-reliance and character through hands-on activities. Mark any skill you practised today (+10 pts)!</p>
+        <div class="grid-3" id="lifeSkillsGrid"></div>
+      </section>
+    </div>
+  </main>
+
+  <div id="footerMount"></div>
+  <script src="js/data.js"></script>
+  <script src="js/storage.js"></script>
+  <script src="js/common.js"></script>
+  <script src="js/routine.js"></script>
+</body>
+</html>

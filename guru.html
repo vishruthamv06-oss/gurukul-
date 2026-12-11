@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Guru Dashboard – GURUKULA</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div id="navbarMount"></div>
+
+  <section class="page-banner">
+    <div class="container">
+      <h1>Guru (Acharya) Dashboard</h1>
+      <p>Teacher portal to upload learning materials to the Digital Library, create custom quizzes, monitor student progress, and send feedback.</p>
+    </div>
+  </section>
+
+  <main class="section">
+    <div class="container">
+      <!-- Teacher Login -->
+      <div id="guruLoginCard" class="card" style="max-width:520px; margin:0 auto;">
+        <span class="tag tag-gold">Acharya Portal</span>
+        <h3>Teacher Login</h3>
+        <form id="guruLoginForm">
+          <div class="form-group">
+            <label for="guruEmail">Guru Email</label>
+            <input type="email" id="guruEmail" class="form-control" placeholder="acharya@gurukula.edu" required />
+          </div>
+          <div class="form-group">
+            <label for="guruPass">Password</label>
+            <input type="password" id="guruPass" class="form-control" placeholder="guru123" required />
+          </div>
+          <div class="btn-group">
+            <button type="submit" class="btn btn-primary">Login as Guru</button>
+            <button type="button" id="demoGuruBtn" class="btn btn-gold">1-Click Demo Guru Login</button>
+          </div>
+          <p style="font-size:0.84rem; color:var(--brown-muted); margin-top:0.75rem;">
+            Demo Credentials: <strong>acharya@gurukula.edu</strong> / <strong>guru123</strong>
+          </p>
+          <div id="guruLoginMsg"></div>
+        </form>
+      </div>
+
+      <!-- Guru Workspace -->
+      <div id="guruWorkspace" hidden>
+        <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:1rem; margin-bottom:1.6rem;">
+          <h2 style="margin:0; font-family:var(--font-display);">Welcome, Acharya Ji 🙏</h2>
+          <button type="button" id="guruLogoutBtn" class="btn btn-outline btn-sm">Logout Guru Portal</button>
+        </div>
+
+        <div class="grid-2" style="margin-bottom:2rem;">
+          <!-- Upload Learning Material -->
+          <div class="card card-green">
+            <span class="tag">Digital Library Upload</span>
+            <h3>Upload Learning Material</h3>
+            <form id="uploadMaterialForm">
+              <div class="form-group">
+                <label for="matTitle">Title</label>
+                <input type="text" id="matTitle" class="form-control" placeholder="e.g. Introduction to Dhanurveda" required />
+              </div>
+              <div class="form-group">
+                <label for="matCategory">Category</label>
+                <select id="matCategory" class="form-control">
+                  <option value="Books">Books</option>
+                  <option value="Stories">Stories</option>
+                  <option value="Notes">Notes</option>
+                  <option value="Sanskrit">Sanskrit</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="matSummary">Short Summary</label>
+                <input type="text" id="matSummary" class="form-control" placeholder="Brief summary for students" required />
+              </div>
+              <div class="form-group">
+                <label for="matContent">Full Study Content</label>
+                <textarea id="matContent" class="form-control" rows="3" placeholder="Write lesson notes or story..." required></textarea>
+              </div>
+              <button type="submit" class="btn btn-primary">Publish to Digital Library</button>
+              <div id="uploadMsg"></div>
+            </form>
+          </div>
+
+          <!-- Create Custom Quiz -->
+          <div class="card">
+            <span class="tag tag-gold">Assessment Builder</span>
+            <h3>Create Custom Quiz Question</h3>
+            <form id="createQuizForm">
+              <div class="form-group">
+                <label for="qzTopic">Topic / Title</label>
+                <input type="text" id="qzTopic" class="form-control" placeholder="e.g. Ayurveda &amp; Health" required />
+              </div>
+              <div class="form-group">
+                <label for="qzQuestion">Question</label>
+                <input type="text" id="qzQuestion" class="form-control" placeholder="Enter multiple-choice question" required />
+              </div>
+              <div class="grid-2" style="gap:0.6rem;">
+                <div class="form-group"><label>Option A</label><input type="text" id="qzOpt0" class="form-control" required /></div>
+                <div class="form-group"><label>Option B</label><input type="text" id="qzOpt1" class="form-control" required /></div>
+                <div class="form-group"><label>Option C</label><input type="text" id="qzOpt2" class="form-control" required /></div>
+                <div class="form-group"><label>Option D</label><input type="text" id="qzOpt3" class="form-control" required /></div>
+              </div>
+              <div class="form-group">
+                <label for="qzCorrect">Correct Option</label>
+                <select id="qzCorrect" class="form-control">
+                  <option value="0">Option A</option>
+                  <option value="1">Option B</option>
+                  <option value="2">Option C</option>
+                  <option value="3">Option D</option>
+                </select>
+              </div>
+              <button type="submit" class="btn btn-gold">Save Quiz Question</button>
+              <div id="quizCreateMsg"></div>
+            </form>
+          </div>
+        </div>
+
+        <!-- Student Progress & Feedback -->
+        <div class="card card-green" style="margin-bottom:2rem;">
+          <span class="tag">Shishya Progress Tracker</span>
+          <h3>Registered Student Progress</h3>
+          <div class="data-table-wrap">
+            <table class="data-table">
+              <thead>
+                <tr>
+                  <th>Student Name</th>
+                  <th>Email</th>
+                  <th>Level</th>
+                  <th>Modules Done</th>
+                  <th>Quizzes</th>
+                  <th>Points</th>
+                  <th>Unlocked Badges</th>
+                </tr>
+              </thead>
+              <tbody id="studentProgressBody"></tbody>
+            </table>
+          </div>
+        </div>
+
+        <div class="card">
+          <span class="tag tag-gold">Mentor Feedback</span>
+          <h3>Provide Feedback to a Student</h3>
+          <form id="feedbackForm">
+            <div class="grid-2">
+              <div class="form-group">
+                <label for="fbStudentSelect">Select Student</label>
+                <select id="fbStudentSelect" class="form-control" required></select>
+              </div>
+              <div class="form-group">
+                <label for="fbMessage">Guidance / Feedback Message</label>
+                <input type="text" id="fbMessage" class="form-control" placeholder="e.g. Wonderful consistency in Sanskrit & Yoga!" required />
+              </div>
+            </div>
+            <button type="submit" class="btn btn-primary">Send Feedback to Dashboard</button>
+            <div id="feedbackMsg"></div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <div id="footerMount"></div>
+  <script src="js/storage.js"></script>
+  <script src="js/common.js"></script>
+  <script src="js/guru.js"></script>
+</body>
+</html>

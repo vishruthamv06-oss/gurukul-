@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Traditional Learning &amp; Quizzes – GURUKULA</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Noto+Serif+Devanagari:wght@500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div id="navbarMount"></div>
+
+  <section class="page-banner">
+    <div class="container">
+      <h1>Traditional Learning &amp; Interactive Quizzes</h1>
+      <p>Study six classical Indian knowledge modules with curated notes, illustrations, and auto-graded quizzes saved to your Student Dashboard.</p>
+    </div>
+  </section>
+
+  <main class="section">
+    <div class="container">
+      <!-- Module Selector Tabs -->
+      <div class="tabs" id="moduleTabs"></div>
+
+      <!-- Active Module Workspace -->
+      <div id="moduleDetailMount" class="grid-2" style="align-items:start;"></div>
+
+      <!-- Custom Guru Quizzes Section -->
+      <section id="customGuruQuizSection" style="margin-top:3rem;" hidden>
+        <div class="card card-green">
+          <span class="tag">Added by Your Acharya</span>
+          <h3>Guru's Custom Quiz Questions</h3>
+          <div id="customGuruQuizContainer"></div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <div id="footerMount"></div>
+  <script src="js/data.js"></script>
+  <script src="js/storage.js"></script>
+  <script src="js/common.js"></script>
+  <script src="js/learning.js"></script>
+</body>
+</html>

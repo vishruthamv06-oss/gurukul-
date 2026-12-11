@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sanskrit Learning &amp; Shloka of the Day – GURUKULA</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Noto+Sans+Kannada:wght@400;600&family=Noto+Serif+Devanagari:wght@500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div id="navbarMount"></div>
+
+  <section class="page-banner">
+    <div class="container">
+      <h1>Sanskrit Learning &amp; Shloka of the Day</h1>
+      <p>Master Devanagari vowels and consonants, basic Sanskrit vocabulary with English &amp; Kannada meanings, simple sentences, and daily shlokas with audio pronunciation.</p>
+    </div>
+  </section>
+
+  <main class="section">
+    <div class="container">
+      <!-- Shloka of the Day -->
+      <section class="card card-green" style="margin-bottom:2.4rem; background:linear-gradient(135deg, #FFFDF7, var(--green-light));">
+        <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:0.75rem;">
+          <span class="tag">🪷 Shloka of the Day</span>
+          <div class="btn-group">
+            <button type="button" id="prevShlokaBtn" class="btn btn-outline btn-sm">← Previous</button>
+            <button type="button" id="nextShlokaBtn" class="btn btn-outline btn-sm">Next →</button>
+            <button type="button" id="listenShlokaBtn" class="btn btn-primary btn-sm">🔊 Listen Pronunciation</button>
+          </div>
+        </div>
+        <h2 id="shlokaTitle" style="font-family:var(--font-display); margin:0.6rem 0;"></h2>
+        <p id="shlokaSanskrit" style="font-family:var(--font-sanskrit); font-size:1.45rem; font-weight:700; color:var(--brown-dark); margin:0.4rem 0;"></p>
+        <p id="shlokaTranslit" style="font-style:italic; color:var(--green-deep); margin:0 0 0.9rem;"></p>
+        <div class="grid-2">
+          <div style="padding:0.9rem; background:#fff; border-radius:10px; border:1px solid var(--border-soft);">
+            <strong>English Translation:</strong>
+            <p id="shlokaEnglish" style="margin:0.3rem 0 0;"></p>
+          </div>
+          <div style="padding:0.9rem; background:#fff; border-radius:10px; border:1px solid var(--border-soft);">
+            <strong>Kannada Translation (ಕನ್ನಡ ಅನುವಾದ):</strong>
+            <p id="shlokaKannada" style="margin:0.3rem 0 0; font-family:'Noto Sans Kannada', sans-serif;"></p>
+          </div>
+        </div>
+        <div style="margin-top:0.9rem; padding:0.85rem 1rem; background:var(--gold-soft); border-radius:10px;">
+          <strong>Moral Lesson:</strong> <span id="shlokaLesson"></span>
+        </div>
+      </section>
+
+      <!-- Sanskrit Alphabet -->
+      <section style="margin-bottom:2.4rem;">
+        <h2 class="section-title" style="text-align:left;">1. Sanskrit Alphabet (वर्णमाला) — Click any letter to hear pronunciation</h2>
+        <div class="grid-2">
+          <div class="card">
+            <span class="tag">Swaras (Vowels)</span>
+            <div id="vowelsGrid" style="display:grid; grid-template-columns:repeat(auto-fill, minmax(84px, 1fr)); gap:0.65rem;"></div>
+          </div>
+          <div class="card card-green">
+            <span class="tag">Vyanjanas (Sample Consonants)</span>
+            <div id="consonantsGrid" style="display:grid; grid-template-columns:repeat(auto-fill, minmax(84px, 1fr)); gap:0.65rem;"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Basic Sanskrit Words (English & Kannada) -->
+      <section style="margin-bottom:2.4rem;">
+        <h2 class="section-title" style="text-align:left;">2. Basic Sanskrit Words (English &amp; Kannada Meanings)</h2>
+        <div class="data-table-wrap">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>Sanskrit</th>
+                <th>Transliteration</th>
+                <th>English Meaning</th>
+                <th>Kannada Meaning (ಕನ್ನಡ)</th>
+                <th>Pronounce</th>
+              </tr>
+            </thead>
+            <tbody id="wordsTableBody"></tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- Simple Sentence Learning -->
+      <section>
+        <h2 class="section-title" style="text-align:left;">3. Simple Sentence Learning</h2>
+        <div class="grid-2" id="sentencesGrid"></div>
+      </section>
+    </div>
+  </main>
+
+  <div id="footerMount"></div>
+  <script src="js/data.js"></script>
+  <script src="js/storage.js"></script>
+  <script src="js/common.js"></script>
+  <script src="js/sanskrit.js"></script>
+</body>
+</html>

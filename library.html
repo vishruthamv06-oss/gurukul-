@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Digital Library – GURUKULA</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div id="navbarMount"></div>
+
+  <section class="page-banner">
+    <div class="container">
+      <h1>Digital Gurukula Library</h1>
+      <p>Search and explore ancient Indian texts, inspiring Upanishadic &amp; Panchatantra stories, Ayurveda study notes, and Sanskrit guides—plus materials shared by your Guru.</p>
+    </div>
+  </section>
+
+  <main class="section">
+    <div class="container">
+      <div class="card card-green" style="margin-bottom:1.8rem;">
+        <div class="grid-2" style="align-items:center;">
+          <div class="form-group" style="margin:0;">
+            <label for="librarySearch">Search Books, Stories &amp; Notes</label>
+            <input type="search" id="librarySearch" class="form-control" placeholder="Search by title, topic, or author..." />
+          </div>
+          <div>
+            <div class="tabs" id="libraryFilters" style="margin:0; justify-content:flex-start;">
+              <button type="button" class="tab-btn active" data-cat="All">All</button>
+              <button type="button" class="tab-btn" data-cat="Books">Books</button>
+              <button type="button" class="tab-btn" data-cat="Stories">Stories</button>
+              <button type="button" class="tab-btn" data-cat="Notes">Notes</button>
+              <button type="button" class="tab-btn" data-cat="Sanskrit">Sanskrit</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="grid-3" id="libraryGrid"></div>
+    </div>
+  </main>
+
+  <!-- Reader Modal -->
+  <div class="modal-backdrop" id="readerModal" hidden>
+    <div class="modal-card">
+      <div style="display:flex; justify-content:space-between; align-items:center; gap:1rem; margin-bottom:0.8rem;">
+        <span class="tag" id="modalCategory">Category</span>
+        <button type="button" id="closeModalBtn" class="btn btn-outline btn-sm">Close ✕</button>
+      </div>
+      <h2 id="modalTitle" style="font-family:var(--font-display); margin:0 0 0.35rem;"></h2>
+      <p id="modalAuthor" style="font-size:0.88rem; color:var(--green-deep); font-weight:600; margin:0 0 1rem;"></p>
+      <p id="modalContent" style="line-height:1.75; color:var(--brown-dark);"></p>
+    </div>
+  </div>
+
+  <div id="footerMount"></div>
+  <script src="js/data.js"></script>
+  <script src="js/storage.js"></script>
+  <script src="js/common.js"></script>
+  <script src="js/library.js"></script>
+</body>
+</html>

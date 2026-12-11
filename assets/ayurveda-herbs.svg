@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 360" role="img" aria-label="Ayurvedic medicinal herbs, mortar and pestle, and brass vessels">
+  <rect width="600" height="360" fill="#EDF4E4"/>
+  <circle cx="300" cy="180" r="135" fill="#DCEBD0"/>
+  <!-- Mortar & Pestle -->
+  <path d="M210 210 Q210 275 280 275 Q350 275 350 210 Z" fill="#6B4423"/>
+  <ellipse cx="280" cy="210" rx="70" ry="14" fill="#8C5D34"/>
+  <line x1="295" y1="208" x2="355" y2="145" stroke="#533219" stroke-width="18" stroke-linecap="round"/>
+  <!-- Healing Leaves -->
+  <path d="M165 180 C180 120 235 120 245 170 C210 190 185 190 165 180 Z" fill="#5D8C43"/>
+  <path d="M365 185 C395 130 445 140 440 190 C410 205 385 200 365 185 Z" fill="#70A354"/>
+  <circle cx="430" cy="248" r="26" fill="#C99738"/>
+</svg>

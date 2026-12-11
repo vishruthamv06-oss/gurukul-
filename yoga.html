@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Yoga, Breathing &amp; Meditation – GURUKULA</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div id="navbarMount"></div>
+
+  <section class="page-banner">
+    <div class="container">
+      <h1>Yoga, Pranayama &amp; Meditation</h1>
+      <p>Cultivate bodily strength, calm breathing, and mental focus through Surya Namaskar, guided Pranayama, and a live Meditation Timer.</p>
+    </div>
+  </section>
+
+  <main class="section">
+    <div class="container">
+      <!-- Meditation Timer & Breathing Coach -->
+      <div class="grid-2" style="margin-bottom:2.5rem;">
+        <div class="card card-green" style="text-align:center;">
+          <span class="tag">Dhyana Timer</span>
+          <h3>Meditation Timer</h3>
+          <div style="font-family:var(--font-display); font-size:3rem; font-weight:700; color:var(--brown-dark); margin:0.8rem 0;" id="medTimerDisplay">03:00</div>
+          <div class="btn-group" style="justify-content:center; margin-bottom:1rem;">
+            <button type="button" class="btn btn-outline btn-sm preset-min" data-min="1">1 min</button>
+            <button type="button" class="btn btn-outline btn-sm preset-min" data-min="3">3 min</button>
+            <button type="button" class="btn btn-outline btn-sm preset-min" data-min="5">5 min</button>
+            <button type="button" class="btn btn-outline btn-sm preset-min" data-min="10">10 min</button>
+          </div>
+          <div class="btn-group" style="justify-content:center;">
+            <button type="button" id="startTimerBtn" class="btn btn-primary">Start</button>
+            <button type="button" id="pauseTimerBtn" class="btn btn-outline">Pause</button>
+            <button type="button" id="resetTimerBtn" class="btn btn-outline">Reset</button>
+            <button type="button" id="logYogaBtn" class="btn btn-gold">Log Session (+15 pts)</button>
+          </div>
+          <div id="yogaSessionMsg"></div>
+        </div>
+
+        <div class="card" style="text-align:center;">
+          <span class="tag tag-gold">Pranayama Guide</span>
+          <h3>Guided Breathing Exercise</h3>
+          <div class="breathing-circle" id="breathingCircle">Ready</div>
+          <p id="breathInstruction" style="color:var(--brown-muted); font-size:0.92rem;">Follow 4s Inhale • 4s Hold • 4s Exhale for calm focus.</p>
+          <button type="button" id="toggleBreathBtn" class="btn btn-primary">Start Breathing Cycle</button>
+        </div>
+      </div>
+
+      <!-- Surya Namaskar 12 Steps -->
+      <section class="card card-green" style="margin-bottom:2.5rem;">
+        <span class="tag">Sun Salutation</span>
+        <h3>Surya Namaskar — 12 Classical Steps</h3>
+        <div class="grid-4" id="suryaGrid" style="margin-top:1rem;"></div>
+      </section>
+
+      <!-- Yoga Tutorials & Wellness -->
+      <section>
+        <h2 class="section-title" style="text-align:left;">Yoga Asanas &amp; Holistic Wellness</h2>
+        <div class="grid-3">
+          <article class="card">
+            <img src="assets/yoga-ashram.svg" alt="Peaceful meditation in ashram" style="border-radius:10px; margin-bottom:0.8rem;" />
+            <h3>Padmasana (Lotus Posture)</h3>
+            <p style="font-size:0.9rem; color:var(--brown-muted);">Calms the mind, aligns the spine, and prepares the body for Pranayama and silent study.</p>
+          </article>
+          <article class="card card-green">
+            <h3>Vrikshasana (Tree Pose)</h3>
+            <p style="font-size:0.9rem; color:var(--brown-muted);">Strengthens legs and ankles while sharpening balance, concentration, and poise.</p>
+            <h3 style="margin-top:1rem;">Bhujangasana (Cobra Pose)</h3>
+            <p style="font-size:0.9rem; color:var(--brown-muted);">Opens the chest, improves spinal flexibility, and relieves stiffness from long desk study.</p>
+          </article>
+          <article class="card">
+            <h3>Health &amp; Wellness Principles</h3>
+            <ul style="padding-left:1.1rem; font-size:0.9rem; color:var(--brown-muted); display:grid; gap:0.45rem;">
+              <li><strong>Early Rising:</strong> Sync with sunlight for natural energy.</li>
+              <li><strong>Anulom Vilom:</strong> Alternate-nostril breathing lowers stress.</li>
+              <li><strong>Satvik Diet:</strong> Fresh, seasonal fruits, grains, and hydration.</li>
+              <li><strong>Digital Rest:</strong> Step away from screens before sleep.</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <div id="footerMount"></div>
+  <script src="js/storage.js"></script>
+  <script src="js/common.js"></script>
+  <script src="js/yoga.js"></script>
+</body>
+</html>
